@@ -81,8 +81,7 @@ print("Accuracy:", accuracy)
 
 ## Output:
 
-![alt text](ML-11-a.png)
-![alt text](ML-11-b.png)
+<img width="1265" height="731" alt="image" src="https://github.com/user-attachments/assets/625eaf4e-4b75-4ee1-89e6-2ccf81fc419f" />
 
 
 
