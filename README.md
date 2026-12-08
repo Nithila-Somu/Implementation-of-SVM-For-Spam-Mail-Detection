@@ -82,6 +82,7 @@ print("Accuracy:", accuracy)
 ## Output:
 
 <img width="1265" height="731" alt="image" src="https://github.com/user-attachments/assets/625eaf4e-4b75-4ee1-89e6-2ccf81fc419f" />
+<img width="1274" height="314" alt="image" src="https://github.com/user-attachments/assets/ff3d564c-4886-45b4-bb6e-1487edea375a" />
 
 
 
